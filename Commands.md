@@ -1,5 +1,3 @@
-# Commands
-
 To show all commands available to you, type `!help` anywhere the bot can see. You will receive a private message listing all commands available to you.
 
 ### Syntax Help
