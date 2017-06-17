@@ -54,7 +54,7 @@ Syntax: `!taekim [limit] <query>`
 Aliases: `tk`  
 Searches http://guidetojapanese.org/.
 
-## Moderation Commands:
+## Moderation Commands
 ### !warn
 Syntax: `!warn <user> [reason]` or `!warn <user> [duration=hours] [reason=str]`  
 Adds a warning to a user. The user will not be restricted in any way.  
@@ -86,7 +86,7 @@ Displays punishment history for a user.
 Syntax: `!bans [page]`  
 Lists the bans in this server, including banned users' Discord IDs.
 
-## Bot Commands:
+## Bot Commands
 ### !uptime
 Syntax: `!uptime`  
 Displays bot process uptime.
